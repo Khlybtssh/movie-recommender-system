@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎬 Movie Recommender System
 
 A collaborative filtering recommender system built with **PyTorch**, using **Matrix Factorization with Bias** to predict user ratings and generate personalized movie recommendations.
